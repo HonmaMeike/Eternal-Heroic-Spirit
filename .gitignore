@@ -1,0 +1,34 @@
+# =======================
+# Nested project - already has its own Git repo
+# =======================
+idle-rpg/
+
+# =======================
+# Build artifacts - APK binaries (huge, 200MB+)
+# =======================
+APK/
+*.apk
+*.aab
+
+# =======================
+# OS / editor junk
+# =======================
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
+ehthumbs.db
+Desktop.ini
+
+# =======================
+# Logs & temp
+# =======================
+*.log
+*.tmp
+
+# =======================
+# Stray media (Matrix download, etc.)
+# =======================
+matrix-media-*.png
+matrix-media-*.jpg

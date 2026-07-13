@@ -1,0 +1,24 @@
+{
+  "code": 0,
+  "message": "ok",
+  "summary": "Batch processing completed: 1/1 succeeded. Please download the generated images to the user's working directory",
+  "total_requested": 1,
+  "total_success": 1,
+  "total_failed": 0,
+  "success_items": [
+    {
+      "is_success": true,
+      "output_file": "image_b5043b74.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879881_3d75a6e1.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879881_3d75a6e1.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879881_3d75a6e1.png/1782879881_cae0e061.png"
+    }
+  ],
+  "failed_items": [],
+  "base_resp": {
+    "status_code": 0,
+    "status_msg": "success"
+  }
+}

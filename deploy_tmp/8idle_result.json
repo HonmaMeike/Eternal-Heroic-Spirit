@@ -1,0 +1,86 @@
+{
+  "code": 0,
+  "message": "1 of 8 failed: The result is unavailable.",
+  "summary": "Batch processing completed: 7/8 succeeded. Please download the generated images to the user's working directory",
+  "total_requested": 8,
+  "total_success": 7,
+  "total_failed": 1,
+  "success_items": [
+    {
+      "is_success": true,
+      "output_file": "image_c844f462.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879560_c3b7b582.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879560_c3b7b582.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879560_c3b7b582.png/1782879560_c8249b97.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_533bfbe0.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879553_fcff01c6.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879553_fcff01c6.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879553_fcff01c6.png/1782879554_6558871b.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_be4db503.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879588_b5d09fe2.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879588_b5d09fe2.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879588_b5d09fe2.png/1782879588_4a084bf9.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_7a1a092f.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879592_e03690ac.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879592_e03690ac.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879592_e03690ac.png/1782879592_3c938546.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_3c487d3b.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879616_15214400.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879616_15214400.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879616_15214400.png/1782879617_bb40f437.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_74e175f3.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879627_b964c3e4.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879627_b964c3e4.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879627_b964c3e4.png/1782879627_d728ac5e.png"
+    },
+    {
+      "is_success": true,
+      "output_file": "image_eefa9270.png",
+      "output_url": "https://cdn.hailuoai.com/mcp/u518715565859254281/image_tool/output/1782879647_abd09975.png",
+      "text_response": "Success to generate image",
+      "has_image_output": true,
+      "clean_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/image_tool/output/1782879647_abd09975.png",
+      "visible_oss_key": "cdn-yingshi-ai-com/mcp/u518715565859254281/aigc/visible/image_tool/output/1782879647_abd09975.png/1782879648_6064e1f8.png"
+    }
+  ],
+  "failed_items": [
+    {
+      "is_success": false,
+      "output_file": "image_d857c1dd.png",
+      "text_response": "The result is unavailable.",
+      "has_image_output": false,
+      "error_msg": "The result is unavailable."
+    }
+  ],
+  "base_resp": {
+    "status_code": 0,
+    "status_msg": "success"
+  }
+}
